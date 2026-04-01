@@ -1,0 +1,10 @@
+C:\Users\Tripsize\Desktop\prog\line algoritm\bin\Debug\line algoritm.exe.config
+C:\Users\Tripsize\Desktop\prog\line algoritm\bin\Debug\line algoritm.exe
+C:\Users\Tripsize\Desktop\prog\line algoritm\bin\Debug\line algoritm.pdb
+C:\Users\Tripsize\Desktop\prog\line algoritm\obj\Debug\line algoritm.csproj.AssemblyReference.cache
+C:\Users\Tripsize\Desktop\prog\line algoritm\obj\Debug\line_algoritm.Form1.resources
+C:\Users\Tripsize\Desktop\prog\line algoritm\obj\Debug\line_algoritm.Properties.Resources.resources
+C:\Users\Tripsize\Desktop\prog\line algoritm\obj\Debug\line algoritm.csproj.GenerateResource.cache
+C:\Users\Tripsize\Desktop\prog\line algoritm\obj\Debug\line algoritm.csproj.CoreCompileInputs.cache
+C:\Users\Tripsize\Desktop\prog\line algoritm\obj\Debug\line algoritm.exe
+C:\Users\Tripsize\Desktop\prog\line algoritm\obj\Debug\line algoritm.pdb
